@@ -37,7 +37,7 @@ namespace Hoge\Fuga {
 FQSEN(Fully Qualified Structural Element Name) is notation to identify class/interface/trait members.
 It is introduced in [PSR-5](https://github.com/php-fig/fig-standards/blob/master/proposed/phpdoc.md).
 FQSEN must start with `\`.
-However, as a original extension in this library, the namespace ends with '\'.
+However, as a original extension in this library, the namespace ends with `\`.
 Because, it is impossible to distinguish the difference between namespace and class.
 
 FQSEN has the following ABNF definition.
