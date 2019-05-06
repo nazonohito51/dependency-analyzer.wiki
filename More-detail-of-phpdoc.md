@@ -53,7 +53,7 @@ class SomeClass
 
     /**
      * You can write FQSEN, too.
-     * @da-internal \Acme\Application\SomeClass5::someMethod
+     * @da-internal \Acme\Application\SomeClass5::someMethod()
      */
     public function someMethod3()
     {
