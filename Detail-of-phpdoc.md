@@ -1,13 +1,13 @@
 ## `@da-internal`
-`@da-internal` can restrict depender of class or class member.
+`@da-internal` can restrict depender to access class or class member.
 
 ```php
 <?php
 namespace Your\Some\Namespace;
 
 /**
- * Restrict depender of this class and all class member.
- * @da-internal \App\
+ * Restrict to access this class and class member.
+ * @da-internal \Acme\
  */
 class SomeClass
 {
@@ -21,14 +21,14 @@ class SomeClass
     }
 
     /**
-     * You can restrict depender of public class constant.
-     * @da-internal !\App\
+     * Restrict to access public class constant.
+     * @da-internal \Acme\Application\SomeClass1
      */
     public const SOME_CONSTANT = 'some_constant';
 
     /**
-     * You can restrict depender of public property.
-     * @da-internal !\App\
+     * Restrict to access public property.
+     * @da-internal \Acme\Application\SomeClass1
      */
     public $someProperty;
 
